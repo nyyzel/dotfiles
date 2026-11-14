@@ -1,0 +1,5 @@
+exec mako --config=$HOME/.config/mako/config
+exec_always autotiling --limit 2
+exec wl-clip-persist --clipboard regular
+exec waterfox
+exec flatpak run org.telegram.desktop

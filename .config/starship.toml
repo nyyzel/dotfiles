@@ -1,0 +1,26 @@
+add_newline = false
+format = "$directory$fill$cmd_duration$time$line_break$username $character"
+
+[character]
+success_symbol = ""
+error_symbol = ""
+
+[directory]
+format = "[ $path]($style)"
+style = "purple bold"
+
+[username]
+show_always = true
+format = "[$user]($style)"
+style_user = "bold yellow"
+
+[time]
+disabled = false
+time_format = " %H:%M"
+format = "[$time]($style)"
+style = "blue bold"
+
+[cmd_duration]
+disabled = false
+format = "[ $duration ]($style)"
+style = "yellow bold"

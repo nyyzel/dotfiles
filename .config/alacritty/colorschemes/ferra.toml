@@ -1,0 +1,36 @@
+
+[colors]
+
+[colors.primary]
+background = '0x2b292d'
+foreground = '0xfecdb2'
+
+[colors.normal]
+black = '0x383539'
+red = '0xe06b75'
+green = '0xb1b695'
+yellow = '0xf5d76e'
+blue = '0xffa07a'
+magenta = '0xf6b6c9'
+cyan = '0xd1d1e0'
+white = '0xd1d1e0'
+
+[colors.bright]
+black = '0x383539'
+red = '0xe06b75'
+green = '0xb1b695'
+yellow = '0xf5d76e'
+blue = '0xffa07a'
+magenta = '0xf6b6c9'
+cyan = '0xd1d1e0'
+white = '0xd1d1e0'
+
+[colors.cursor]
+cursor = '0xffa07a'
+
+[font]
+normal = {family = "JetbrainsMono Nerd Font", style = "Regular"}
+size = 13
+
+[window]
+opacity = 1

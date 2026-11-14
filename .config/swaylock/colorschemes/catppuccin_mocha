@@ -1,0 +1,36 @@
+# Other
+daemonize
+
+# Indicator
+indicator-radius=75
+indicator-thickness=10
+hide-keyboard-layout
+
+
+# Font
+font=jetbrainsmono
+font-size=39
+
+# Colors
+color=1e1e2e
+text-color=cdd6f4
+text-caps-lock-color=313244
+key-hl-color=00000000
+bs-hl-color=00000000
+caps-lock-bs-hl-color=00000000
+separator-color=00000000
+inside-color=cba6f7
+inside-clear-color=f9e2af
+inside-caps-lock-color=cba6f7
+inside-ver-color=a6e3a1
+inside-wrong-color=f38ba8
+ring-color=00000000
+line-color=00000000
+ring-clear-color=00000000
+line-clear-color=00000000
+ring-caps-lock-color=00000000
+line-caps-lock-color=00000000
+ring-ver-color=00000000
+line-ver-color=00000000
+ring-wrong-color=00000000
+line-wrong-color=00000000

@@ -1,0 +1,25 @@
+# Global
+max-history=3
+max-visible=3
+default-timeout=5000
+sort=-time
+
+
+# Interactions
+on-touch=dismiss
+on-button-left=dismiss
+on-button-middle=dismiss
+on-button-right=dismiss-all
+
+# Style
+font=jetbrainsmono 13
+background-color=#1e1e2eff
+text-color=#cdd6f4ff
+border-color=#cba6f7ff
+border-size=2
+border-radius=0
+width=350
+height=125
+margin=5
+padding=5
+icons=0

@@ -1,0 +1,46 @@
+# Cursor theme
+seat * xcursor_theme "Bibata-Modern-Classic" 24
+
+exec_always {
+
+# Icon theme
+gsettings set org.gnome.desktop.interface icon-theme 'Papirus-Dark'
+# GTK theme
+gsettings set org.gnome.desktop.interface gtk-theme 'Graphite-red-Dark'
+
+}
+
+# Border & Gaps
+include $HOME/.config/sway/modules/focus
+
+# Syntax: client.<state>                    tborder bg      text    indictr border
+# Focused window
+client.focused                              #000000 #000000 #ffffff #eb6f92 #eb6f92
+# Unfocused window
+client.unfocused                            #000000 #000000 #ffffff #6e6a86 #6e6a86
+# Focused window, but in another workspace
+client.focused_inactive                     #000000 #000000 #ffffff #6e6a86 #6e6a86
+# Windows that require attention
+client.urgent                               #000000 #000000 #ffffff #6e6a86 #6e6a86
+
+# Wallpaper
+include	$HOME/.config/sway/modules/wallpaper
+
+# Font
+font pango:JetBrainsMonoNerdFont 13
+
+# Swaybar
+bar {
+    pango_markup enabled
+    position top
+    status_command $HOME/.config/sway/scripts/statusbar.sh
+
+    colors {
+        statusline #e0def4
+        background #191724
+        focused_workspace #eb6f92 #eb6f92 #26233a
+        active_workspace #191724 #191724 #e0def4
+        inactive_workspace #191724 #191724 #e0def4
+        urgent_workspace #191724 #191724 #e0def4
+    }
+}

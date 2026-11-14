@@ -1,0 +1,9 @@
+include ./modules/autostart
+include ./modules/variables
+include ./modules/display
+include ./modules/idle
+include ./modules/input
+include ./modules/keybinds
+include ./modules/windowrules
+include ./modules/custom
+include /etc/sway/config.d/*

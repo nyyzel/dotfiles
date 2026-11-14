@@ -1,0 +1,19 @@
+# Touchpad config
+input type:touchpad {
+    dwt enabled
+    tap enabled
+    natural_scroll enabled
+    middle_emulation enabled
+}
+
+# Keyboard config, ua and us layout cycled with caps lock
+input type:keyboard {
+    xkb_layout us,ua
+    xkb_options grp:caps_toggle
+}
+
+# Mouse config
+input type:pointer {
+    accel_profile "adaptive"
+    pointer_accel -0.85
+}

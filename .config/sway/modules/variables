@@ -1,0 +1,17 @@
+# Super(4)/Alt(1)
+set $mod Mod4
+
+# Navigation
+set $left h
+set $down j
+set $up k
+set $right l
+
+# Terminal
+set $term alacritty
+
+# App launcher
+set $menu fuzzel --config=$HOME/.config/fuzzel/fuzzel.ini
+
+# File manager
+set $fm thunar

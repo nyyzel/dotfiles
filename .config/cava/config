@@ -1,0 +1,14 @@
+[general]
+# Framerate
+framerate = 60
+
+# Sensetivity
+autosens=true
+sensitivity = 85
+
+[color]
+# Colors can be one of seven predefined: black, blue, cyan, green, magenta, red, white, yellow.
+# Or defined by hex code '#xxxxxx' (hex code must be within ''). User defined colors requires
+# default is to keep current terminal color
+background = default
+foreground = blue
