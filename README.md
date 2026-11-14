@@ -79,4 +79,5 @@ capslock = toggle keyboard layout (english and ukrainian by default)
 - thunar
 - wireplumber (wpctl)
 - wl-clip-persist
+
 You also need some gtk themes(catppuccin, everforest, graphite, graphite blue, graphite red), black papirus icon theme, bibata modern classic, and oxygen silver cursor themes.
