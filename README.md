@@ -24,10 +24,6 @@ sudo dnf in -y stow
 cd dotfiles
 stow .
 ```
-5. Clone my wallpapers repo in *Home/Pictures* for default wallpapers (optional)
-```bash
-git clone https://github.com/nyyzel/Walls.git
-```
 # Keybinds
 **mod = super**
 mod+q = close focused window
