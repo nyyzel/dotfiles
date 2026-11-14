@@ -1,5 +1,4 @@
 My **sway** dotfiles.
-![fastfetch](./pictures/fastfetch.png)
 | Distro        | Fedora     |
 | ------------- | ---------- |
 | WC            | Sway       |
