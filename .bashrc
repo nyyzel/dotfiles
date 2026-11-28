@@ -25,10 +25,14 @@ fi
 unset rc
 
 eval "$(starship init bash)"
+eval "$(fzf --bash)"
+eval "$(zoxide init bash)"
 
 alias l='ls -a'
 alias neofetch='fastfetch'
 alias ff='fastfetch'
 alias dnfi='sudo dnf in -y'
 alias dnfr='sudo dnf rm -y'
+alias dnfs='dnf search'
 alias upd='sudo dnf up --refresh -y && flatpak update -y'
+alias cd='z'

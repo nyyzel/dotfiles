@@ -2,31 +2,31 @@
 [colors]
 
 [colors.primary]
-background = '0x2b292d'
-foreground = '0xfecdb2'
+background = '0x0d1216'
+foreground = '0xc4dbf2'
 
 [colors.normal]
-black = '0x383539'
-red = '0xe06b75'
-green = '0xb1b695'
-yellow = '0xf5d76e'
-blue = '0xffa07a'
-magenta = '0xf6b6c9'
-cyan = '0xd1d1e0'
-white = '0xd1d1e0'
+black = '0x13191e'
+red = '0xf76265'
+green = '0x98d86a'
+yellow = '0xfcc14b'
+blue = '0x7aa2f7'
+magenta = '0xa579f7'
+cyan = '0x71d7fc'
+white = '0xe5fcfa'
 
 [colors.bright]
-black = '0x383539'
-red = '0xe06b75'
-green = '0xb1b695'
-yellow = '0xf5d76e'
-blue = '0xffa07a'
-magenta = '0xf6b6c9'
-cyan = '0xd1d1e0'
-white = '0xd1d1e0'
+black = '0x13191e'
+red = '0xf76265'
+green = '0x98d86a'
+yellow = '0xfcc14b'
+blue = '0x7aa2f7'
+magenta = '0xa579f7'
+cyan = '0x71d7fc'
+white = '0xe5fcfa'
 
 [colors.cursor]
-cursor = '0xffa07a'
+cursor = '0x7aa2f7'
 
 [font]
 normal = {family = "JetbrainsMono Nerd Font", style = "Regular"}

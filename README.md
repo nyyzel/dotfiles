@@ -32,7 +32,6 @@ mod+e = thunar
 mod+r = fuzzel
 mod+f = fullscreen focused window
 mod+v = control center
-mod+shift+v = tools
 mod+shift+n = sleep
 mod+shift+m = logout
 mod+1-7 = switch workspace
@@ -42,20 +41,6 @@ mod+shift+h/j/k/l = move focused window
 prsc = screenshot the screen
 mod+prsc = screenshot a region of screen
 capslock = toggle keyboard layout (english and ukrainian by default)
-# Features
-- Changing sway colorscheme in 1 click
-- Self-written scripts for control center, colorscheme change, and statusbar
-- Useful tools menu (W.I.P.)
-- High functional Wi-Fi, Bluetooth, Sound management scripts, coded by claude (maybe i will rewrite it myself later)
-- Own colorschemes
-# Colorschemes
-- Hyphen (custom)
-- Shades Of Gray (custom)
-- Rose Pine
-- Catppuccin Mocha
-- Everforest
-- Nord
-- Ferra
 # Dependencies
 - alacritty
 - autotiling
@@ -75,5 +60,5 @@ capslock = toggle keyboard layout (english and ukrainian by default)
 - thunar
 - wireplumber (wpctl)
 - wl-clip-persist
-
-You also need some gtk themes(catppuccin, everforest, graphite, graphite blue, graphite red), black papirus icon theme, bibata modern classic, and oxygen silver cursor themes.
+- zoxide
+You also need Bibata Modern Classic cursor theme, Graphite Blue gtk theme, and Papirus Black icon theme.

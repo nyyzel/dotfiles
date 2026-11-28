@@ -27,9 +27,6 @@ bindsym --to-code $mod+Shift+n exec swaylock & swayidle timeout 1 'swaymsg "outp
 # Control center
 bindsym --to-code $mod+v exec alacritty --class control_center -e $HOME/.config/sway/scripts/control_center.sh
 
-# Tools menu
-bindsym --to-code $mod+Shift+v exec alacritty --class tools -e $HOME/.config/sway/scripts/tools.sh
-
 # Moving around
 
 # Move your focus around
